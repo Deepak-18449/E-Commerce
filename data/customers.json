@@ -1,0 +1,39 @@
+[
+  {
+    "id": "C001",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+1-234-567-8900",
+    "address": "123 Main St, City, State",
+    "orders": [
+      "O001",
+      "O002"
+    ]
+  },
+  {
+    "id": "C002",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "phone": "+1-987-654-3210",
+    "address": "456 Oak Ave, City, State",
+    "orders": [
+      "O003"
+    ]
+  },
+  {
+    "id": "C003",
+    "name": "Bob Johnson",
+    "email": "bob@example.com",
+    "phone": "+1-555-123-4567",
+    "address": "789 Pine Rd, City, State",
+    "orders": []
+  },
+  {
+    "id": "C004",
+    "name": "Alice Williams",
+    "email": "alice@example.com",
+    "phone": "+1-111-222-3333",
+    "address": "321 Elm St, City, State",
+    "orders": []
+  }
+]
